@@ -1,0 +1,17 @@
+{
+  "row_count": 9,
+  "columns": [
+    "county",
+    "year",
+    "population",
+    "employment",
+    "gdp_millions"
+  ],
+  "types_sample": {
+    "county": "string",
+    "year": "int",
+    "population": "int",
+    "employment": "int",
+    "gdp_millions": "float"
+  }
+}
