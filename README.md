@@ -2,7 +2,7 @@
 
 This repository is a small, safe sandbox for learning **GitHub workflow fundamentals** in a browser-only environment using the **github.dev** web editor.
 
-*Assumption for this workshop:** github.dev only (no local installs, no terminal/compute).
+**Assumption for this workshop:** github.dev only (no local installs, no terminal/compute).
 
 ## What you will accomplish (deliverable)
 
